@@ -1,3 +1,58 @@
+# Harbour Community Hub — Responsive UI Component Practice
+
+> **Simulated client project | Planned training work, not a paid engagement.** No implementation or completion is claimed by this brief.
+
+## Project overview
+
+- **Sector:** Charity and community services
+- **Learning stage:** 2 — CSS workshop
+- **Client context:** A fictional community organisation needs reusable accessible visual components for its information website.
+- **Team:** Content editor supplies text; designer specifies component states; QA checks responsive behaviour; trainee builds components.
+- **Budget:** £0 learning tools; no purchase required.
+- **Schedule:** Start when the project manager assigns this project. Aim for four weeks or less at five study hours per week, with learning and rework included. Agree actual due dates at kickoff rather than treating every repository as active simultaneously.
+
+## Scope and exclusions
+
+Service card, notice banner, navigation, button states and responsive two-column section. No backend. Complete relevant Odin exercises first; retain upstream instructions and attribution.
+
+## Development tickets
+
+- [ ] UI-01 (45m): select relevant original CSS exercises and record learning goals.
+- [ ] UI-02 (90m): practise box model, spacing and Flexbox.
+- [ ] UI-03 (90m): build a standalone community component demo.
+- [ ] UI-04 (60m): test 320/768/1280px layouts, visible focus and contrast.
+
+## Acceptance criteria
+
+Components work at all three widths; keyboard focus visible; headings readable; demo distinct from original exercise solutions.
+
+## Files and folders
+
+Create a separate `client-demo/` folder, leaving original Odin exercise directories intact.
+
+## How to begin
+
+1. Read this brief, then report any unclear requirement to the simulated project manager.
+2. Clone this repository locally (or pull if already cloned). Open it in VS Code.
+3. Complete only the first ticket; record your work and questions before moving on.
+4. Use Git to commit your own work in small, meaningful changes. When learning branches, request a review before merging.
+5. Record test results, known limitations, and setup instructions before demo or handover.
+
+## Evidence and sign-off
+
+- [ ] Working code written and explained by the trainee.
+- [ ] Test evidence recorded, including failures and fixes.
+- [ ] README updated with actual setup instructions and project status.
+- [ ] Simulated stakeholder acceptance reviewed; no actual customer approval claimed.
+
+## Current status
+
+Not assessed. Update this section after each session with actual evidence, blockers and next ticket.
+
+---
+
+## Original README (retained for reference)
+
 # CSS Exercises
 
 These exercises consist of a series of CSS-related tasks intended to complement the HTML and CSS content on The Odin Project (TOP). They should only be completed when instructed during the course of the curriculum.
@@ -35,3 +90,4 @@ If you have suggestions to improve an exercise, ideas for a new exercise, or not
 - Unless listed in the self-check section, do not worry about getting the exact pixel value for things like margin, padding and font size. These exercises are intended to test your knowledge of CSS, not your ability to guess that a screenshot is using `font: sans-serif bold 16px` or that the margin is _exactly_ `42px`.
 - You may need to add some elements to your HTML to get things into the right spot. (For the first few exercises, we make it explicit when this needs to happen.)
 - You may need to add more selectors to your CSS file. The first few exercises have almost everything already done for you, but as you progress, you'll find that you need to add more and more selectors to get the correct result.
+
